@@ -695,9 +695,10 @@ h2 {
   .mobile-nav-panel {
     position: absolute;
     top: calc(100% + 16px);
-    right: -2vw;
+    right: 0;
     display: grid;
     min-width: 245px;
+    max-width: calc(100vw - 32px);
     padding: 12px 0;
     background: var(--header-teal);
     box-shadow: 0 8px 18px rgb(0 0 0 / 18%);
@@ -833,6 +834,17 @@ h2 {
 
   .contact-form {
     padding: 30px 22px;
+  }
+}
+
+@media (max-width: 380px) {
+  .site-header {
+    gap: 8px;
+    padding: 20px 4%;
+  }
+
+  .brand {
+    font-size: clamp(24px, 7.5vw, 29px);
   }
 }
 
