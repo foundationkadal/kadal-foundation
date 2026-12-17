@@ -298,12 +298,12 @@ h2 {
 
 .support-copy h2 {
   margin-bottom: 20px;
-  font-size: clamp(30px, 2.17vw, 42px);
+  font-size: 24px;
 }
 
 .support-copy p {
   margin-bottom: 32px;
-  font-size: 24px;
+  font-size: 18px;
 }
 
 .support-donate {
@@ -782,16 +782,8 @@ h2 {
     text-align: center;
   }
 
-  .support-copy h2 {
-    font-size: 30px;
-  }
-
   .support-donate {
     margin-top: 30px;
-  }
-
-  .support-copy p {
-    font-size: 18px;
   }
 
   .contact-card {
