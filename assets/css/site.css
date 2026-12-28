@@ -588,7 +588,7 @@ h2 {
 }
 
 .activity-card > p:not(.activity-meta) {
-  margin: 0;
+  margin: 0 0 22px;
   font-size: 18px;
 }
 
