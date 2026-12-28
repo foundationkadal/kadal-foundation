@@ -588,7 +588,6 @@ h2 {
 }
 
 .activity-card > p:not(.activity-meta) {
-  max-width: 850px;
   margin: 0;
   font-size: 18px;
 }
@@ -603,8 +602,50 @@ h2 {
 .activity-gallery img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  height: auto;
+}
+
+.activity-photo {
+  display: block;
+  background: rgb(0 0 0 / 12%);
+  cursor: zoom-in;
+}
+
+.photo-dialog {
+  position: relative;
+  width: min(96vw, 1200px);
+  max-width: 96vw;
+  max-height: 96vh;
+  padding: 48px 16px 16px;
+  border: 1px solid rgb(255 255 255 / 35%);
+  background: var(--ink);
+  color: var(--white);
+}
+
+.photo-dialog::backdrop {
+  background: rgb(0 0 0 / 82%);
+}
+
+.photo-dialog > img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: calc(96vh - 80px);
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.photo-dialog-close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  border: 0;
+  background: transparent;
+  color: var(--white);
+  cursor: pointer;
+  font-size: 32px;
+  line-height: 1;
 }
 
 .cookie-consent {

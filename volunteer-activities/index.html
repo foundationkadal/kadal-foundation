@@ -7,8 +7,8 @@
     <meta name="description" content="Kadal Foundation brings people together, supports those in need, and strengthens communities through meaningful service and compassion.">
     <title>Making a Difference Through Community Service | Kadal Foundation</title>
     <link rel="icon" href="../assets/images/favicon.png" type="image/png">
-    <link rel="stylesheet" href="../assets/css/site.css?v=20261227-blood-drive">
-    <script src="../assets/js/site.js" defer></script>
+    <link rel="stylesheet" href="../assets/css/site.css?v=20261227-photo-lightbox">
+    <script src="../assets/js/site.js?v=20261227-photo-lightbox" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -58,11 +58,21 @@
           <p>The initiative brought together generous donors, volunteers, and community members who shared a common goal of making a positive difference. Through this effort, we encouraged the spirit of giving and raised awareness about the importance of blood donation.</p>
           <p>We are grateful to every donor and volunteer who contributed their time and support. Every donation represents hope and the opportunity to save a life.</p>
           <div class="activity-gallery" aria-label="Photos from the blood donation drive">
-            <img src="../assets/images/activities/blood-drive-01.jpg" alt="Volunteer standing beside a Carter BloodCare donation bus" loading="lazy">
-            <img src="../assets/images/activities/blood-drive-02.jpg" alt="Community members standing beside the Carter BloodCare donation bus" loading="lazy">
-            <img src="../assets/images/activities/blood-drive-03.jpg" alt="Volunteer donating blood at a donation center" loading="lazy">
-            <img src="../assets/images/activities/blood-drive-04.jpg" alt="Blood donor seated after donating" loading="lazy">
-            <img src="../assets/images/activities/blood-drive-05.jpg" alt="Volunteer donating blood at a donation center" loading="lazy">
+            <a class="activity-photo" href="../assets/images/activities/blood-drive-01.jpg" data-open-photo aria-label="Open full-size photo: Volunteer standing beside a Carter BloodCare donation bus">
+              <img src="../assets/images/activities/blood-drive-01.jpg" alt="Volunteer standing beside a Carter BloodCare donation bus" loading="lazy">
+            </a>
+            <a class="activity-photo" href="../assets/images/activities/blood-drive-02.jpg" data-open-photo aria-label="Open full-size photo: Community members standing beside the Carter BloodCare donation bus">
+              <img src="../assets/images/activities/blood-drive-02.jpg" alt="Community members standing beside the Carter BloodCare donation bus" loading="lazy">
+            </a>
+            <a class="activity-photo" href="../assets/images/activities/blood-drive-03.jpg" data-open-photo aria-label="Open full-size photo: Volunteer donating blood at a donation center">
+              <img src="../assets/images/activities/blood-drive-03.jpg" alt="Volunteer donating blood at a donation center" loading="lazy">
+            </a>
+            <a class="activity-photo" href="../assets/images/activities/blood-drive-04.jpg" data-open-photo aria-label="Open full-size photo: Blood donor seated after donating">
+              <img src="../assets/images/activities/blood-drive-04.jpg" alt="Blood donor seated after donating" loading="lazy">
+            </a>
+            <a class="activity-photo" href="../assets/images/activities/blood-drive-05.jpg" data-open-photo aria-label="Open full-size photo: Volunteer donating blood at a donation center">
+              <img src="../assets/images/activities/blood-drive-05.jpg" alt="Volunteer donating blood at a donation center" loading="lazy">
+            </a>
           </div>
         </article>
       </section>
@@ -81,5 +91,9 @@
       <p>This site uses essential browser storage to remember your cookie preference. We do not use analytics cookies.</p>
       <button class="button button-light" type="button" data-accept-cookies>Accept</button>
     </aside>
+    <dialog class="photo-dialog" aria-label="Full-size activity photo">
+      <button class="photo-dialog-close" type="button" aria-label="Close photo" data-close-photo>&times;</button>
+      <img data-photo-dialog-image alt="">
+    </dialog>
   </body>
 </html>

@@ -38,6 +38,27 @@ document.querySelectorAll("[data-close-contact]").forEach((button) => {
   button.addEventListener("click", () => contactDialog?.close());
 });
 
+const photoDialog = document.querySelector(".photo-dialog");
+const photoDialogImage = photoDialog?.querySelector("[data-photo-dialog-image]");
+
+document.querySelectorAll("[data-open-photo]").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    if (!photoDialog || !photoDialogImage) return;
+    event.preventDefault();
+    photoDialogImage.src = link.href;
+    photoDialogImage.alt = link.querySelector("img")?.alt ?? "";
+    photoDialog.showModal();
+  });
+});
+
+document.querySelector("[data-close-photo]")?.addEventListener("click", () => {
+  photoDialog?.close();
+});
+
+photoDialog?.addEventListener("click", (event) => {
+  if (event.target === photoDialog) photoDialog.close();
+});
+
 document.querySelector("[data-contact-form]")?.addEventListener("submit", (event) => {
   event.preventDefault();
   const form = event.currentTarget;
