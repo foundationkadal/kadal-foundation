@@ -12,6 +12,10 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
+## Update volunteer activities
+
+The Volunteer Activities page is at `volunteer-activities/index.html` and is linked from the site navigation. Add new activity cards in that page, ordered newest first. Store event photos in `assets/images/activities/` and reference them with paths such as `../assets/images/activities/photo.jpg` from the activities page. Add only event details and photos approved for public sharing.
+
 ## Publish with GitHub Pages
 
 The repository is [foundationkadal/kadal-foundation](https://github.com/foundationkadal/kadal-foundation). The included Actions workflow enables GitHub Pages and deploys the static site after each push to `main`. The site is published at [https://foundationkadal.github.io/kadal-foundation/](https://foundationkadal.github.io/kadal-foundation/).
