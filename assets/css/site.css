@@ -611,6 +611,18 @@ h2 {
   cursor: zoom-in;
 }
 
+.activity-video-heading {
+  margin: 28px 0 12px;
+  font-size: 20px;
+}
+
+.activity-video {
+  display: block;
+  width: 100%;
+  max-height: 720px;
+  background: #000;
+}
+
 .photo-dialog {
   position: relative;
   width: min(96vw, 1200px);
