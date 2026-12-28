@@ -553,6 +553,7 @@ h2 {
 
 .activities-page > h1 {
   margin-bottom: 20px;
+  text-transform: none;
 }
 
 .activities-intro {
@@ -592,12 +593,18 @@ h2 {
   font-size: 18px;
 }
 
-.activity-gallery-empty {
+.activity-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
   margin-top: 28px;
-  padding: 32px 20px;
-  border: 1px dashed rgb(255 255 255 / 45%);
-  color: var(--text);
-  text-align: center;
+}
+
+.activity-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
 }
 
 .cookie-consent {
