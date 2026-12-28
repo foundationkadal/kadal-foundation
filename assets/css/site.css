@@ -695,6 +695,13 @@ h2 {
   background: #000;
 }
 
+.video-playback-error {
+  margin: 0 0 12px;
+  color: var(--white);
+  font-size: 15px;
+  text-align: center;
+}
+
 .photo-dialog-close {
   position: absolute;
   top: 8px;

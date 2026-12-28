@@ -61,9 +61,16 @@ photoDialog?.addEventListener("click", (event) => {
 
 const videoDialog = document.querySelector(".video-dialog");
 const activityVideo = videoDialog?.querySelector("video");
+const videoPlaybackError = videoDialog?.querySelector("[data-video-playback-error]");
 
 document.querySelector("[data-open-video]")?.addEventListener("click", () => {
-  videoDialog?.showModal();
+  if (!videoDialog || !activityVideo) return;
+  if (videoPlaybackError) videoPlaybackError.hidden = true;
+  videoDialog.showModal();
+  activityVideo.play().catch((error) => {
+    if (videoPlaybackError) videoPlaybackError.hidden = false;
+    console.error("Could not automatically start the activity video.", error);
+  });
 });
 
 document.querySelector("[data-close-video]")?.addEventListener("click", () => {
