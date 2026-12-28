@@ -599,6 +599,10 @@ h2 {
   margin-top: 28px;
 }
 
+.activity-gallery-five {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
 .activity-gallery img {
   display: block;
   width: 100%;
@@ -649,10 +653,10 @@ h2 {
   transform: translate(-50%, -50%);
 }
 
-.photo-dialog,
-.video-dialog {
+.photo-dialog {
   position: fixed;
   inset: 0;
+  width: min(96vw, 1200px);
   margin: auto;
   max-width: 96vw;
   max-height: 96vh;
@@ -662,37 +666,67 @@ h2 {
   color: var(--white);
 }
 
-.photo-dialog {
-  width: min(96vw, 1200px);
-}
-
-.video-dialog {
-  width: min(96vw, 960px);
-}
-
-.photo-dialog::backdrop,
-.video-dialog::backdrop {
+.photo-dialog::backdrop {
   background: rgb(0 0 0 / 82%);
 }
 
-.photo-dialog > img {
+.media-viewer {
+  position: relative;
+  display: block;
+  min-height: 160px;
+  touch-action: pan-y;
+}
+
+.media-viewer > img,
+.media-viewer > video {
   display: block;
   width: auto;
   max-width: 100%;
   height: auto;
-  max-height: calc(96vh - 80px);
+  max-height: calc(96vh - 128px);
   margin: 0 auto;
   object-fit: contain;
 }
 
-.video-dialog > video {
-  display: block;
-  width: auto;
-  max-width: 100%;
-  height: auto;
-  max-height: calc(96vh - 80px);
-  margin: 0 auto;
+.media-viewer > [hidden] {
+  display: none;
+}
+
+.media-viewer > video {
   background: #000;
+}
+
+.media-viewer-nav {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 50%;
+  background: rgb(0 0 0 / 70%);
+  color: var(--white);
+  cursor: pointer;
+  font-size: 34px;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.media-viewer-prev {
+  left: 8px;
+}
+
+.media-viewer-next {
+  right: 8px;
+}
+
+.media-viewer-count {
+  margin: 10px 0 0;
+  color: var(--white);
+  font-size: 14px;
+  text-align: center;
 }
 
 .video-playback-error {
@@ -820,6 +854,10 @@ h2 {
 }
 
 @media (max-width: 900px) {
+  .activity-gallery-five {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .site-header {
     min-height: 100px;
     padding: 20px 5%;
@@ -902,6 +940,10 @@ h2 {
 }
 
 @media (max-width: 620px) {
+  .activity-gallery-five {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .hero {
     min-height: auto;
     grid-template-columns: 1fr;

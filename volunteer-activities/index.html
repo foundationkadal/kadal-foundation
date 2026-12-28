@@ -7,8 +7,8 @@
     <meta name="description" content="Kadal Foundation brings people together, supports those in need, and strengthens communities through meaningful service and compassion.">
     <title>Making a Difference Through Community Service | Kadal Foundation</title>
     <link rel="icon" href="../assets/images/favicon.png" type="image/png">
-    <link rel="stylesheet" href="../assets/css/site.css?v=20261227-christmas-video-autoplay">
-    <script src="../assets/js/site.js?v=20261227-christmas-video-autoplay" defer></script>
+    <link rel="stylesheet" href="../assets/css/site.css?v=20261227-activity-carousel">
+    <script src="../assets/js/site.js?v=20261227-activity-carousel" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -109,15 +109,12 @@
           <p>In 2025, Kadal Foundation proudly organized a blood donation drive to support patients in need and help save lives.</p>
           <p>The event brought together community members, donors, and volunteers who came forward to make a meaningful difference. Through this initiative, we encouraged the importance of blood donation and promoted the spirit of giving back to the community.</p>
           <p>We sincerely thank all the donors and volunteers for their generosity, time, and support. Every donation can bring hope and make a life-saving difference.</p>
-          <div class="activity-gallery" aria-label="Photos from the 2025 blood donation drive">
+          <div class="activity-gallery activity-gallery-five" aria-label="Photos from the 2025 blood donation drive">
             <a class="activity-photo" href="../assets/images/activities/blood-drive-2025-01.jpeg" data-open-photo aria-label="Open full-size photo: Volunteers at the 2025 blood drive table">
               <img src="../assets/images/activities/blood-drive-2025-01.jpeg" alt="Volunteers at the 2025 blood drive table" loading="lazy">
             </a>
             <a class="activity-photo" href="../assets/images/activities/blood-drive-2025-02.jpeg" data-open-photo aria-label="Open full-size photo: Volunteers holding blood donation flyers">
               <img src="../assets/images/activities/blood-drive-2025-02.jpeg" alt="Volunteers holding blood donation flyers" loading="lazy">
-            </a>
-            <a class="activity-photo" href="../assets/images/activities/blood-drive-2025-03.jpeg" data-open-photo aria-label="Open full-size photo: Volunteers beside the Carter BloodCare mobile bus">
-              <img src="../assets/images/activities/blood-drive-2025-03.jpeg" alt="Volunteers beside the Carter BloodCare mobile bus" loading="lazy">
             </a>
             <a class="activity-photo" href="../assets/images/activities/blood-drive-2025-04.jpeg" data-open-photo aria-label="Open full-size photo: Volunteers standing in front of the blood donation bus">
               <img src="../assets/images/activities/blood-drive-2025-04.jpeg" alt="Volunteers standing in front of the blood donation bus" loading="lazy">
@@ -146,17 +143,19 @@
       <p>This site uses essential browser storage to remember your cookie preference. We do not use analytics cookies.</p>
       <button class="button button-light" type="button" data-accept-cookies>Accept</button>
     </aside>
-    <dialog class="photo-dialog" aria-label="Full-size activity photo">
-      <button class="photo-dialog-close" type="button" aria-label="Close photo" data-close-photo>&times;</button>
-      <img data-photo-dialog-image alt="">
-    </dialog>
-    <dialog class="video-dialog" aria-label="2026 Christmas visit video">
-      <button class="photo-dialog-close" type="button" aria-label="Close video" data-close-video>&times;</button>
+    <dialog class="photo-dialog" aria-label="Activity photo and video viewer">
+      <button class="photo-dialog-close" type="button" aria-label="Close media viewer" data-close-media>&times;</button>
+      <div class="media-viewer">
+        <button class="media-viewer-nav media-viewer-prev" type="button" aria-label="Previous photo or video" data-viewer-previous>&lsaquo;</button>
+        <img data-photo-dialog-image alt="">
+        <video data-viewer-video controls playsinline preload="none" poster="../assets/images/activities/senior-living-christmas-05.jpeg" aria-label="Video from the 2026 Christmas visit to senior living communities" hidden>
+          <source src="../assets/images/activities/senior-living-christmas-2026.mp4" type="video/mp4">
+          Your browser does not support HTML video. You can <a href="../assets/images/activities/senior-living-christmas-2026.mp4">download the video</a>.
+        </video>
+        <button class="media-viewer-nav media-viewer-next" type="button" aria-label="Next photo or video" data-viewer-next>&rsaquo;</button>
+      </div>
+      <p class="media-viewer-count" data-viewer-count aria-live="polite"></p>
       <p class="video-playback-error" data-video-playback-error role="status" hidden>Automatic playback was blocked. Press Play to start the video.</p>
-      <video controls preload="metadata" playsinline aria-label="Video from the 2026 Christmas visit to senior living communities">
-        <source src="../assets/images/activities/senior-living-christmas-2026.mp4" type="video/mp4">
-        Your browser does not support HTML video. You can <a href="../assets/images/activities/senior-living-christmas-2026.mp4">download the video</a>.
-      </video>
     </dialog>
   </body>
 </html>
