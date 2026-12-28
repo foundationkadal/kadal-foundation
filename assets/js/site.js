@@ -59,6 +59,26 @@ photoDialog?.addEventListener("click", (event) => {
   if (event.target === photoDialog) photoDialog.close();
 });
 
+const videoDialog = document.querySelector(".video-dialog");
+const activityVideo = videoDialog?.querySelector("video");
+
+document.querySelector("[data-open-video]")?.addEventListener("click", () => {
+  videoDialog?.showModal();
+});
+
+document.querySelector("[data-close-video]")?.addEventListener("click", () => {
+  videoDialog?.close();
+});
+
+videoDialog?.addEventListener("click", (event) => {
+  if (event.target === videoDialog) videoDialog.close();
+});
+
+videoDialog?.addEventListener("close", () => {
+  activityVideo?.pause();
+  if (activityVideo && activityVideo.readyState > 0) activityVideo.currentTime = 0;
+});
+
 document.querySelector("[data-contact-form]")?.addEventListener("submit", (event) => {
   event.preventDefault();
   const form = event.currentTarget;

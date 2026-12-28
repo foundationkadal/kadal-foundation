@@ -7,8 +7,8 @@
     <meta name="description" content="Kadal Foundation brings people together, supports those in need, and strengthens communities through meaningful service and compassion.">
     <title>Making a Difference Through Community Service | Kadal Foundation</title>
     <link rel="icon" href="../assets/images/favicon.png" type="image/png">
-    <link rel="stylesheet" href="../assets/css/site.css?v=20261227-christmas-activity">
-    <script src="../assets/js/site.js?v=20261227-photo-lightbox" defer></script>
+    <link rel="stylesheet" href="../assets/css/site.css?v=20261227-christmas-video-modal">
+    <script src="../assets/js/site.js?v=20261227-christmas-video-modal" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -74,15 +74,15 @@
             </a>
           </div>
           <h3 class="activity-video-heading">Christmas visit video</h3>
-          <video class="activity-video" controls preload="metadata" playsinline poster="../assets/images/activities/senior-living-christmas-05.jpeg" aria-label="Video from the 2026 Christmas visit to senior living communities">
-            <source src="../assets/images/activities/senior-living-christmas-2026.mp4" type="video/mp4">
-            Your browser does not support HTML video. You can <a href="../assets/images/activities/senior-living-christmas-2026.mp4">download the video</a>.
-          </video>
+          <button class="activity-video-preview" type="button" data-open-video aria-label="Open video player for the 2026 Christmas visit">
+            <img src="../assets/images/activities/senior-living-christmas-05.jpeg" alt="" loading="lazy">
+            <span class="activity-video-play" aria-hidden="true">Play video</span>
+          </button>
         </article>
         <article class="activity-card">
           <h2>Blood Donation Drive – 2026</h2>
           <p><strong>Giving Blood. Saving Lives. Making a Difference.</strong></p>
-          <p>In 2025, Kadal Foundation proudly hosted a blood donation drive to support patients and families in need of life-saving blood donations.</p>
+          <p>In 2026, Kadal Foundation proudly hosted a blood donation drive to support patients and families in need of life-saving blood donations.</p>
           <p>The initiative brought together generous donors, volunteers, and community members who shared a common goal of making a positive difference. Through this effort, we encouraged the spirit of giving and raised awareness about the importance of blood donation.</p>
           <p>We are grateful to every donor and volunteer who contributed their time and support. Every donation represents hope and the opportunity to save a life.</p>
           <div class="activity-gallery" aria-label="Photos from the blood donation drive">
@@ -122,6 +122,13 @@
     <dialog class="photo-dialog" aria-label="Full-size activity photo">
       <button class="photo-dialog-close" type="button" aria-label="Close photo" data-close-photo>&times;</button>
       <img data-photo-dialog-image alt="">
+    </dialog>
+    <dialog class="video-dialog" aria-label="2026 Christmas visit video">
+      <button class="photo-dialog-close" type="button" aria-label="Close video" data-close-video>&times;</button>
+      <video controls preload="metadata" playsinline aria-label="Video from the 2026 Christmas visit to senior living communities">
+        <source src="../assets/images/activities/senior-living-christmas-2026.mp4" type="video/mp4">
+        Your browser does not support HTML video. You can <a href="../assets/images/activities/senior-living-christmas-2026.mp4">download the video</a>.
+      </video>
     </dialog>
   </body>
 </html>

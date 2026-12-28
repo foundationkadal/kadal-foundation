@@ -616,16 +616,44 @@ h2 {
   font-size: 20px;
 }
 
-.activity-video {
+.activity-video-preview {
+  position: relative;
   display: block;
-  width: 100%;
-  max-height: 720px;
+  width: min(100%, 360px);
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
   background: #000;
+  color: var(--white);
+  cursor: pointer;
 }
 
-.photo-dialog {
-  position: relative;
-  width: min(96vw, 1200px);
+.activity-video-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0.8;
+}
+
+.activity-video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--white);
+  transform: translate(-50%, -50%);
+}
+
+.photo-dialog,
+.video-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
   max-width: 96vw;
   max-height: 96vh;
   padding: 48px 16px 16px;
@@ -634,7 +662,16 @@ h2 {
   color: var(--white);
 }
 
-.photo-dialog::backdrop {
+.photo-dialog {
+  width: min(96vw, 1200px);
+}
+
+.video-dialog {
+  width: min(96vw, 960px);
+}
+
+.photo-dialog::backdrop,
+.video-dialog::backdrop {
   background: rgb(0 0 0 / 82%);
 }
 
@@ -646,6 +683,16 @@ h2 {
   max-height: calc(96vh - 80px);
   margin: 0 auto;
   object-fit: contain;
+}
+
+.video-dialog > video {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: calc(96vh - 80px);
+  margin: 0 auto;
+  background: #000;
 }
 
 .photo-dialog-close {
