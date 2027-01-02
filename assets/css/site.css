@@ -603,6 +603,16 @@ h2 {
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
 }
 
+.activity-gallery-single .activity-photo {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+}
+
+.activity-gallery-single .activity-photo img {
+  height: 100%;
+  object-fit: cover;
+}
+
 .activity-gallery-five {
   grid-template-columns: repeat(5, minmax(0, 1fr));
 }
