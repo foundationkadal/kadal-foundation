@@ -599,6 +599,10 @@ h2 {
   margin-top: 28px;
 }
 
+.activity-gallery-single {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
 .activity-gallery-five {
   grid-template-columns: repeat(5, minmax(0, 1fr));
 }
